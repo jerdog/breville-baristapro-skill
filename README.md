@@ -1,4 +1,4 @@
-# Barista Pro skill
+# Breville Barista Pro skill
 
 A [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) that coaches you through using a **Breville (Sage) Barista Pro (BES878)** espresso machine:
 
@@ -24,3 +24,11 @@ barista-pro/
 ## Caveats
 
 Written from general knowledge of the machine, not from Breville's manual. Button sequences and menu names can differ by firmware and region; your machine's screen prompts and manual win. Not affiliated with or endorsed by Breville or Sage.
+
+## Releases
+
+Download `barista-pro.skill` from [Releases](https://github.com/jerdog/breville-baristapro-skill/releases) once one is published, or build it yourself:
+
+```bash
+zip -r barista-pro.skill barista-pro -x '*/.*'
+```
